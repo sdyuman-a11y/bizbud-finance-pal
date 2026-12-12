@@ -56,6 +56,7 @@ const SECTORS = [
   "Energy",
   "Consumer",
   "Industrials",
+  "Defense",
   "Real estate",
   "Utilities",
   "Communication",
