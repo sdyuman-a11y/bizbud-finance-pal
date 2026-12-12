@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.15"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -29,6 +29,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -72,6 +73,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avg_price?: number
           company_name?: string
@@ -106,7 +108,7 @@ export type Database = {
           customer_email: string | null
           customer_name: string
           due_date: string
-          fraud_flags: Json
+          fraud_flags: NonNullable<Json>
           fraud_score: number
           id: string
           invoice_number: string
@@ -119,6 +121,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           created_at?: string
@@ -126,7 +129,7 @@ export type Database = {
           customer_email?: string | null
           customer_name: string
           due_date: string
-          fraud_flags?: Json
+          fraud_flags?: NonNullable<Json>
           fraud_score?: number
           id?: string
           invoice_number: string
@@ -146,7 +149,7 @@ export type Database = {
           customer_email?: string | null
           customer_name?: string
           due_date?: string
-          fraud_flags?: Json
+          fraud_flags?: NonNullable<Json>
           fraud_score?: number
           id?: string
           invoice_number?: string
@@ -170,6 +173,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
